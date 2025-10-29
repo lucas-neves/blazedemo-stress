@@ -1,0 +1,34 @@
+{
+  "Purchase Confirmation" : {
+    "transaction" : "Purchase Confirmation",
+    "sampleCount" : 24757,
+    "errorCount" : 54,
+    "errorPct" : 0.21812013,
+    "meanResTime" : 1184.9681706183994,
+    "medianResTime" : 653.5,
+    "minResTime" : 242.0,
+    "maxResTime" : 10435.0,
+    "pct1ResTime" : 2700.0,
+    "pct2ResTime" : 3784.0,
+    "pct3ResTime" : 7624.1600000001345,
+    "throughput" : 190.4120967865988,
+    "receivedKBytesPerSec" : 1073.7346523654417,
+    "sentKBytesPerSec" : 118.56243732838915
+  },
+  "Total" : {
+    "transaction" : "Total",
+    "sampleCount" : 24757,
+    "errorCount" : 54,
+    "errorPct" : 0.21812013,
+    "meanResTime" : 1184.9681706183994,
+    "medianResTime" : 653.5,
+    "minResTime" : 242.0,
+    "maxResTime" : 10435.0,
+    "pct1ResTime" : 2700.0,
+    "pct2ResTime" : 3784.0,
+    "pct3ResTime" : 7624.1600000001345,
+    "throughput" : 190.4120967865988,
+    "receivedKBytesPerSec" : 1073.7346523654417,
+    "sentKBytesPerSec" : 118.56243732838915
+  }
+}
